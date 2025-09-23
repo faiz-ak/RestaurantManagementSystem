@@ -1,0 +1,5 @@
+package com.cts.rms.config;
+
+public class AdminInitializer {
+
+}

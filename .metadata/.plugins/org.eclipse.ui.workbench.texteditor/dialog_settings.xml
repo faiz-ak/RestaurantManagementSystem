@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="my-2"/>
+			<item value="container"/>
+			<item value="footer"/>
+			<item value="mock"/>
+			<item value="json"/>
+			<item value="J"/>
+			<item value="btn"/>
+			<item value="nav"/>
+			<item value="nav-links"/>
+			<item value="div"/>
+			<item value="nav-actions"/>
+			<item value="user-actions"/>
+			<item value="content-table"/>
+			<item value="input"/>
+			<item value="alert"/>
+		</list>
+	</section>
+</section>

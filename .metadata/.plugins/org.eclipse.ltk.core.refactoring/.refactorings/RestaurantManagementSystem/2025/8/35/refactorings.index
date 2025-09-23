@@ -1,0 +1,27 @@
+1756042594148	Rename type 'BillingReservation'
+1756144527822	Delete element
+1756144531527	Delete element
+1756145757839	Delete element
+1756149716598	Delete element
+1756353152090	Rename package 'com.cts.rms.controller'
+1756355556530	Rename type 'UserController'
+1756355567862	Rename type 'TableController'
+1756355576896	Rename type 'OrderController'
+1756355585848	Rename type 'MenuController'
+1756355596094	Rename type 'BillingController'
+1756355605584	Rename type 'AdUserController'
+1756355621378	Rename type 'AdTableController'
+1756355629327	Rename type 'AdOrderController'
+1756355637957	Rename type 'AdMenuController'
+1756355646068	Rename type 'AdBillingController'
+1756361203747	Delete element
+1756368649435	Delete element
+1756374798687	Delete element
+1756383206206	Rename resource 'Order_form'
+1756383251310	Delete element
+1756385788979	Rename resource 'UserReservation.html'
+1756386074679	Rename resource 'Admin_Table'
+1756386089791	Delete element
+1756386158019	Rename resource 'style.css'
+1756387036360	Delete element
+1756392110279	Delete element
